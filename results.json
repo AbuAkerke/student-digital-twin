@@ -1,0 +1,37 @@
+{
+  "source": "https://www.kaggle.com/datasets/lainguyn123/student-performance-factors",
+  "input_sha256": "e8df8c4148ef83fb295ca1c092f2c6ee15272c0a8e3018b769a788ab50e96e97",
+  "matches_archived_copy": true,
+  "source_rows": 6607,
+  "source_columns": 20,
+  "predictors": [
+    "Hours_Studied",
+    "Attendance",
+    "Sleep_Hours",
+    "Previous_Scores",
+    "Tutoring_Sessions",
+    "Physical_Activity"
+  ],
+  "target": "Exam_Score",
+  "observed_score_range": [
+    55,
+    101
+  ],
+  "scores_above_100": 1,
+  "training_rows": 5285,
+  "holdout_rows": 1322,
+  "evaluations": {
+    "Training median": {
+      "mae_score_points": 2.8078668683812404,
+      "r2": -0.007140648098822755
+    },
+    "Linear regression": {
+      "mae_score_points": 1.2658558481860007,
+      "r2": 0.6416391364668392
+    },
+    "Random forest": {
+      "mae_score_points": 1.3526563934472757,
+      "r2": 0.6168715274943263
+    }
+  }
+}
